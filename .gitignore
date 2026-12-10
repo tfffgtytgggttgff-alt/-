@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Buildozer
+.buildozer/
+bin/
+*.apk
+*.aab
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local junk / helper scripts that must not be committed
+buildozer.spec.backup
+download_helper.sh
+get-pip.py
+platform-34.zip
+directory
+ds
+running
+data.xlsx
